@@ -1,0 +1,26 @@
+name: Run Tests
+
+on: [push, pull_request]
+
+jobs:
+
+  test:
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout module
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          tools: phpunit:12
+          coverage: none
+
+      # Only the module tests, the stubs bring their own tests which are not meant to run here
+      - name: Run Tests
+        run: phpunit --configuration tests/phpunit.xml tests/AWTRIXNGValidationTest.php

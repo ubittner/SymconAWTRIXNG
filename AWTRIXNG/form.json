@@ -1,0 +1,1011 @@
+{
+    "elements": [
+        {
+            "type": "ExpansionPanel",
+            "caption": "Info",
+            "items": [
+                {
+                    "type": "ValidationTextBox",
+                    "name": "Note",
+                    "caption": "Notiz",
+                    "width": "600px"
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Gerät",
+            "items": [
+                {
+                    "type": "Label",
+                    "caption": "Netzwerk",
+                    "bold": true
+                },
+                {
+                    "type": "RowLayout",
+                    "items": [
+                        {
+                            "type": "ValidationTextBox",
+                            "name": "DeviceIP",
+                            "caption": "IP-Adresse oder Hostname"
+                        },
+                        {
+                            "type": "NumberSpinner",
+                            "name": "Port",
+                            "caption": "Port",
+                            "minimum": 1,
+                            "maximum": 65535
+                        },
+                        {
+                            "type": "NumberSpinner",
+                            "name": "Timeout",
+                            "caption": "Verbindungs-Timeout",
+                            "minimum": 500,
+                            "suffix": "ms"
+                        }
+                    ]
+                },
+                {
+                    "type": "Label",
+                    "caption": "Authentifizierung (nur wenn am Gerät unter System › Web server aktiviert)",
+                    "bold": true
+                },
+                {
+                    "type": "RowLayout",
+                    "items": [
+                        {
+                            "type": "ValidationTextBox",
+                            "name": "UserName",
+                            "caption": "Benutzername"
+                        },
+                        {
+                            "type": "PasswordTextBox",
+                            "name": "Password",
+                            "caption": "Kennwort"
+                        }
+                    ]
+                },
+                {
+                    "type": "Label",
+                    "caption": "Status",
+                    "bold": true
+                },
+                {
+                    "type": "NumberSpinner",
+                    "name": "StatusInterval",
+                    "caption": "Statusaktualisierung",
+                    "minimum": 0,
+                    "suffix": "Sekunden"
+                },
+                {
+                    "type": "Label",
+                    "caption": "Neustart",
+                    "bold": true
+                },
+                {
+                    "type": "RowLayout",
+                    "items": [
+                        {
+                            "type": "CheckBox",
+                            "name": "UseAutomaticReboot",
+                            "caption": "Täglicher Neustart"
+                        },
+                        {
+                            "type": "SelectTime",
+                            "name": "RebootTime",
+                            "caption": "Uhrzeit"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Einstellungen",
+            "items": [
+                {
+                    "type": "CheckBox",
+                    "name": "ManageSettings",
+                    "caption": "Einstellungen durch Symcon verwalten (überschreibt die Werte am Gerät beim Übernehmen)"
+                },
+                {
+                    "type": "NumberSpinner",
+                    "name": "AppDuration",
+                    "caption": "Anzeigedauer pro App",
+                    "minimum": 1,
+                    "suffix": "Sekunden"
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "AutoTransition",
+                    "caption": "Automatisch zur nächsten App wechseln"
+                },
+                {
+                    "type": "Select",
+                    "name": "TransitionEffect",
+                    "caption": "Übergangseffekt",
+                    "options": [
+                        {
+                            "caption": "Random",
+                            "value": "Random"
+                        },
+                        {
+                            "caption": "Slide",
+                            "value": "Slide"
+                        },
+                        {
+                            "caption": "Dim",
+                            "value": "Dim"
+                        },
+                        {
+                            "caption": "Zoom",
+                            "value": "Zoom"
+                        },
+                        {
+                            "caption": "Rotate",
+                            "value": "Rotate"
+                        },
+                        {
+                            "caption": "Pixelate",
+                            "value": "Pixelate"
+                        },
+                        {
+                            "caption": "Curtain",
+                            "value": "Curtain"
+                        },
+                        {
+                            "caption": "Ripple",
+                            "value": "Ripple"
+                        },
+                        {
+                            "caption": "Blink",
+                            "value": "Blink"
+                        },
+                        {
+                            "caption": "Reload",
+                            "value": "Reload"
+                        },
+                        {
+                            "caption": "Fade",
+                            "value": "Fade"
+                        },
+                        {
+                            "caption": "Cover",
+                            "value": "Cover"
+                        },
+                        {
+                            "caption": "Uncover",
+                            "value": "Uncover"
+                        },
+                        {
+                            "caption": "Split",
+                            "value": "Split"
+                        },
+                        {
+                            "caption": "Blinds",
+                            "value": "Blinds"
+                        },
+                        {
+                            "caption": "Blocks",
+                            "value": "Blocks"
+                        },
+                        {
+                            "caption": "Flash",
+                            "value": "Flash"
+                        },
+                        {
+                            "caption": "Diamond",
+                            "value": "Diamond"
+                        },
+                        {
+                            "caption": "Wave",
+                            "value": "Wave"
+                        },
+                        {
+                            "caption": "Rain",
+                            "value": "Rain"
+                        },
+                        {
+                            "caption": "Melt",
+                            "value": "Melt"
+                        },
+                        {
+                            "caption": "Interlace",
+                            "value": "Interlace"
+                        }
+                    ]
+                },
+                {
+                    "type": "NumberSpinner",
+                    "name": "TransitionDuration",
+                    "caption": "Dauer des Übergangs",
+                    "minimum": 0,
+                    "suffix": "ms"
+                },
+                {
+                    "type": "Select",
+                    "name": "TimeMode",
+                    "caption": "Stil der Uhr-App",
+                    "options": [
+                        {
+                            "caption": "0: Uhrzeit mittig, Wochentagsleiste über die volle Breite",
+                            "value": 0
+                        },
+                        {
+                            "caption": "1: Kalenderbox mit Kopfleiste, Wochentagsleiste unten",
+                            "value": 1
+                        },
+                        {
+                            "caption": "2: Kalenderbox mit Kopfleiste, Wochentagsleiste oben",
+                            "value": 2
+                        },
+                        {
+                            "caption": "3: Kalenderbox mit abgeschrägten Ecken, Wochentagsleiste unten",
+                            "value": 3
+                        },
+                        {
+                            "caption": "4: Kalenderbox mit abgeschrägten Ecken, Wochentagsleiste oben",
+                            "value": 4
+                        },
+                        {
+                            "caption": "5: Große Uhr",
+                            "value": 5
+                        },
+                        {
+                            "caption": "6: Binäruhr",
+                            "value": 6
+                        }
+                    ]
+                },
+                {
+                    "type": "SelectColor",
+                    "name": "TextColor",
+                    "caption": "Standard-Textfarbe",
+                    "allowTransparent": false
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "Uppercase",
+                    "caption": "Texte in Großbuchstaben"
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Integrierte Apps",
+            "items": [
+                {
+                    "type": "CheckBox",
+                    "name": "ManageBuiltInApps",
+                    "caption": "Integrierte Apps durch Symcon verwalten (kein Neustart erforderlich)"
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "UseBuiltInAppTime",
+                    "caption": "Uhrzeit (Time)"
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "UseBuiltInAppDate",
+                    "caption": "Datum (Date)"
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "UseBuiltInAppTemperature",
+                    "caption": "Temperatur (Temperature, benötigt Sensor)"
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "UseBuiltInAppHumidity",
+                    "caption": "Luftfeuchtigkeit (Humidity, benötigt Sensor)"
+                },
+                {
+                    "type": "CheckBox",
+                    "name": "UseBuiltInAppBattery",
+                    "caption": "Batterie (Battery, benötigt Batterie)"
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Pushed Apps (eigene Apps)",
+            "items": [
+                {
+                    "type": "Label",
+                    "caption": "Pushed Apps erscheinen in der App-Rotation und zeigen den Inhalt einer Variable: eine String-Variable als Lauftext, andere Variablen als Wert mit Einheit. Ist die Variable leer, wird die App ausgeblendet."
+                },
+                {
+                    "type": "List",
+                    "name": "PushedApps",
+                    "caption": "Pushed Apps",
+                    "rowCount": 5,
+                    "add": true,
+                    "delete": true,
+                    "columns": [
+                        {
+                            "caption": "Aktiviert",
+                            "name": "Use",
+                            "width": "100px",
+                            "add": true,
+                            "edit": {
+                                "type": "CheckBox"
+                            }
+                        },
+                        {
+                            "caption": "App-Name",
+                            "name": "AppName",
+                            "width": "150px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox",
+                                "validate": "^[A-Za-z0-9_-]{1,32}$"
+                            }
+                        },
+                        {
+                            "caption": "Bezeichnung",
+                            "name": "Designation",
+                            "width": "auto",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            }
+                        },
+                        {
+                            "caption": "Variable (String = Lauftext, sonst Wert mit Einheit)",
+                            "name": "VariableID",
+                            "width": "250px",
+                            "add": 0,
+                            "edit": {
+                                "type": "SelectVariable"
+                            }
+                        },
+                        {
+                            "caption": "Text davor (optional)",
+                            "name": "Text",
+                            "width": "150px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Einheit (nur Zahlenwerte, leer = Einheit aus der Darstellung)",
+                            "name": "Unit",
+                            "width": "100px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Nachkommastellen (nur mit eigener Einheit)",
+                            "name": "Digits",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "maximum": 6
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Icon (Name, z. B. sun)",
+                            "name": "Icon",
+                            "width": "100px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            }
+                        },
+                        {
+                            "caption": "Textfarbe",
+                            "name": "TextColor",
+                            "width": "100px",
+                            "add": 16777215,
+                            "edit": {
+                                "type": "SelectColor",
+                                "allowTransparent": false
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Texteffekt",
+                            "name": "TextEffect",
+                            "width": "100px",
+                            "add": "none",
+                            "edit": {
+                                "type": "Select",
+                                "options": [
+                                    {
+                                        "caption": "Kein",
+                                        "value": "none"
+                                    },
+                                    {
+                                        "caption": "Blinken",
+                                        "value": "blink"
+                                    },
+                                    {
+                                        "caption": "Pulsieren",
+                                        "value": "fade"
+                                    }
+                                ]
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Effektdauer (ein Zyklus)",
+                            "name": "TextEffectDuration",
+                            "width": "100px",
+                            "add": 1000,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 100,
+                                "suffix": "ms"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Wiederholungen des Lauftexts (0 = aus)",
+                            "name": "Repeat",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Anzeigedauer (0 = Standard)",
+                            "name": "Duration",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "suffix": "Sekunden"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Scrollgeschwindigkeit (0 = Standard, 100 = normal)",
+                            "name": "ScrollSpeed",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "suffix": "%"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Lebensdauer (0 = unbegrenzt)",
+                            "name": "Lifetime",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "suffix": "Minuten"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Nach Ablauf der Lebensdauer",
+                            "name": "LifetimeExpiry",
+                            "width": "100px",
+                            "add": "remove",
+                            "edit": {
+                                "type": "Select",
+                                "options": [
+                                    {
+                                        "caption": "App entfernen",
+                                        "value": "remove"
+                                    },
+                                    {
+                                        "caption": "App rot markieren",
+                                        "value": "mark"
+                                    }
+                                ]
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Bei Änderung senden",
+                            "name": "SendOnChange",
+                            "width": "170px",
+                            "add": true,
+                            "edit": {
+                                "type": "CheckBox"
+                            }
+                        },
+                        {
+                            "caption": "Zyklisch senden",
+                            "name": "UseUpdate",
+                            "width": "140px",
+                            "add": false,
+                            "edit": {
+                                "type": "CheckBox"
+                            }
+                        },
+                        {
+                            "caption": "Nur anzeigen, wenn Bedingung erfüllt (optional)",
+                            "name": "Condition",
+                            "width": "200px",
+                            "add": "",
+                            "edit": {
+                                "type": "SelectCondition",
+                                "multi": true
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Zusätzliche Felder (JSON, optional, z. B. {\"effect\":\"Plasma\"})",
+                            "name": "ExtraPayload",
+                            "width": "200px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox",
+                                "multiline": true
+                            },
+                            "visible": false
+                        }
+                    ]
+                },
+                {
+                    "type": "NumberSpinner",
+                    "name": "PushedAppsUpdateInterval",
+                    "caption": "Zyklische Aktualisierung",
+                    "minimum": 0,
+                    "suffix": "Sekunden"
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Benachrichtigungen",
+            "items": [
+                {
+                    "type": "Label",
+                    "caption": "Benachrichtigungen werden einmalig über der App-Rotation angezeigt, sobald die auslösende Variable die Bedingung erfüllt."
+                },
+                {
+                    "type": "List",
+                    "name": "Notifications",
+                    "caption": "Benachrichtigungen",
+                    "rowCount": 5,
+                    "add": true,
+                    "delete": true,
+                    "columns": [
+                        {
+                            "caption": "Aktiviert",
+                            "name": "Use",
+                            "width": "100px",
+                            "add": true,
+                            "edit": {
+                                "type": "CheckBox"
+                            }
+                        },
+                        {
+                            "caption": "Bezeichnung",
+                            "name": "Designation",
+                            "width": "auto",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            }
+                        },
+                        {
+                            "caption": "Auslösende Variable / Bedingung",
+                            "name": "PrimaryCondition",
+                            "width": "200px",
+                            "add": "",
+                            "edit": {
+                                "type": "SelectCondition"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Mehrfachauslösung",
+                            "name": "UseMultipleAlerts",
+                            "width": "160px",
+                            "add": false,
+                            "edit": {
+                                "type": "CheckBox"
+                            }
+                        },
+                        {
+                            "caption": "Weitere Bedingungen",
+                            "name": "SecondaryCondition",
+                            "width": "200px",
+                            "add": "",
+                            "edit": {
+                                "type": "SelectCondition",
+                                "multi": true
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Variable (String = Lauftext, sonst Wert mit Einheit; leer = auslösende Variable)",
+                            "name": "VariableID",
+                            "width": "250px",
+                            "add": 0,
+                            "edit": {
+                                "type": "SelectVariable"
+                            }
+                        },
+                        {
+                            "caption": "Text davor (optional)",
+                            "name": "Text",
+                            "width": "150px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Einheit (nur Zahlenwerte, leer = Einheit aus der Darstellung)",
+                            "name": "Unit",
+                            "width": "100px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Nachkommastellen (nur mit eigener Einheit)",
+                            "name": "Digits",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "maximum": 6
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Icon (Name, z. B. sun)",
+                            "name": "Icon",
+                            "width": "100px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            }
+                        },
+                        {
+                            "caption": "Textfarbe",
+                            "name": "TextColor",
+                            "width": "100px",
+                            "add": 16777215,
+                            "edit": {
+                                "type": "SelectColor",
+                                "allowTransparent": false
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Texteffekt",
+                            "name": "TextEffect",
+                            "width": "100px",
+                            "add": "none",
+                            "edit": {
+                                "type": "Select",
+                                "options": [
+                                    {
+                                        "caption": "Kein",
+                                        "value": "none"
+                                    },
+                                    {
+                                        "caption": "Blinken",
+                                        "value": "blink"
+                                    },
+                                    {
+                                        "caption": "Pulsieren",
+                                        "value": "fade"
+                                    }
+                                ]
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Effektdauer (ein Zyklus)",
+                            "name": "TextEffectDuration",
+                            "width": "100px",
+                            "add": 1000,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 100,
+                                "suffix": "ms"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Wiederholungen des Lauftexts (0 = aus)",
+                            "name": "Repeat",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Anzeigedauer (0 = Standard)",
+                            "name": "Duration",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "suffix": "Sekunden"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Scrollgeschwindigkeit (0 = Standard, 100 = normal)",
+                            "name": "ScrollSpeed",
+                            "width": "100px",
+                            "add": 0,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 0,
+                                "suffix": "%"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Halten bis zur Quittierung",
+                            "name": "Hold",
+                            "width": "100px",
+                            "add": false,
+                            "edit": {
+                                "type": "CheckBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Anzeige einschalten, falls aus",
+                            "name": "Wakeup",
+                            "width": "100px",
+                            "add": false,
+                            "edit": {
+                                "type": "CheckBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Ton (Name einer Melodie oder RTTTL, optional)",
+                            "name": "Sound",
+                            "width": "200px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Vorab-Hinweis",
+                            "name": "UsePreAlert",
+                            "width": "120px",
+                            "add": false,
+                            "edit": {
+                                "type": "CheckBox"
+                            }
+                        },
+                        {
+                            "caption": "Vorab-Hinweis: Text",
+                            "name": "PreAlertText",
+                            "width": "120px",
+                            "add": "ALARM",
+                            "edit": {
+                                "type": "ValidationTextBox"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Vorab-Hinweis: Textfarbe",
+                            "name": "PreAlertColor",
+                            "width": "100px",
+                            "add": 16711680,
+                            "edit": {
+                                "type": "SelectColor",
+                                "allowTransparent": false
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Vorab-Hinweis: Texteffekt",
+                            "name": "PreAlertEffect",
+                            "width": "100px",
+                            "add": "blink",
+                            "edit": {
+                                "type": "Select",
+                                "options": [
+                                    {
+                                        "caption": "Kein",
+                                        "value": "none"
+                                    },
+                                    {
+                                        "caption": "Blinken",
+                                        "value": "blink"
+                                    },
+                                    {
+                                        "caption": "Pulsieren",
+                                        "value": "fade"
+                                    }
+                                ]
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Vorab-Hinweis: Effektdauer (ein Zyklus)",
+                            "name": "PreAlertEffectDuration",
+                            "width": "100px",
+                            "add": 500,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 100,
+                                "suffix": "ms"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Vorab-Hinweis: Anzeigedauer",
+                            "name": "PreAlertDuration",
+                            "width": "100px",
+                            "add": 5,
+                            "edit": {
+                                "type": "NumberSpinner",
+                                "minimum": 1,
+                                "suffix": "Sekunden"
+                            },
+                            "visible": false
+                        },
+                        {
+                            "caption": "Zusätzliche Felder (JSON, optional, z. B. {\"effect\":\"Plasma\"})",
+                            "name": "ExtraPayload",
+                            "width": "200px",
+                            "add": "",
+                            "edit": {
+                                "type": "ValidationTextBox",
+                                "multiline": true
+                            },
+                            "visible": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Automatische Deaktivierung",
+            "items": [
+                {
+                    "type": "CheckBox",
+                    "name": "UseAutomaticDeactivation",
+                    "caption": "Anzeige nachts ausschalten"
+                },
+                {
+                    "type": "RowLayout",
+                    "items": [
+                        {
+                            "type": "SelectTime",
+                            "name": "AutomaticDeactivationStartTime",
+                            "caption": "Ausschalten um"
+                        },
+                        {
+                            "type": "SelectTime",
+                            "name": "AutomaticDeactivationEndTime",
+                            "caption": "Einschalten um"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "RowLayout",
+            "items": [
+                {
+                    "type": "Button",
+                    "caption": "Status aktualisieren",
+                    "onClick": "AWTNG_UpdateStatus($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Apps auslesen",
+                    "onClick": "AWTNG_ShowApps($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Testbenachrichtigung",
+                    "onClick": "AWTNG_SendTestNotification($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Vorherige App",
+                    "onClick": "AWTNG_PreviousApp($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Nächste App",
+                    "onClick": "AWTNG_NextApp($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Neustart",
+                    "onClick": "AWTNG_RebootDevice($id);",
+                    "confirm": "Soll das Gerät neu gestartet werden?"
+                }
+            ]
+        },
+        {
+            "type": "List",
+            "name": "ActualApps",
+            "caption": "Apps auf dem Gerät",
+            "visible": false,
+            "rowCount": 1,
+            "add": false,
+            "delete": false,
+            "columns": [
+                {
+                    "caption": "Position",
+                    "name": "Slot",
+                    "width": "100px"
+                },
+                {
+                    "caption": "Name",
+                    "name": "Name",
+                    "width": "auto"
+                },
+                {
+                    "caption": "Herkunft",
+                    "name": "Origin",
+                    "width": "120px"
+                },
+                {
+                    "caption": "Aktiviert",
+                    "name": "Enabled",
+                    "width": "100px"
+                },
+                {
+                    "caption": "In Rotation",
+                    "name": "InLoop",
+                    "width": "120px"
+                }
+            ],
+            "values": []
+        }
+    ],
+    "status": [
+        {
+            "code": 102,
+            "icon": "active",
+            "caption": "AWTRIX NG ist erreichbar"
+        },
+        {
+            "code": 104,
+            "icon": "inactive",
+            "caption": "Bitte IP-Adresse oder Hostname eintragen"
+        },
+        {
+            "code": 201,
+            "icon": "error",
+            "caption": "AWTRIX NG ist nicht erreichbar"
+        },
+        {
+            "code": 202,
+            "icon": "error",
+            "caption": "Authentifizierung fehlgeschlagen, bitte Benutzername und Kennwort prüfen"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "id": "{5106FABD-A07F-44A3-BB16-B74DFD6393C6}",
+    "name": "AWTRIX NG",
+    "type": 3,
+    "vendor": "AWTRIX",
+    "aliases": [
+        "AWTRIX NG",
+        "Ulanzi TC001",
+        "Ulanzi TC002",
+        "Smart Pixel Clock"
+    ],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "AWTNG",
+    "url": "https://github.com/ubittner/SymconAWTRIXNG"
+}

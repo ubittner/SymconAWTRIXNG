@@ -1,0 +1,12 @@
+{
+    "id": "{0E7AD3F2-36AA-48E9-880C-F528CA1A4937}",
+    "name": "AWTRIX NG",
+    "author": "Ulrich Bittner",
+    "url": "https://github.com/ubittner/SymconAWTRIXNG",
+    "compatibility": {
+        "version": "9.0"
+    },
+    "version": "1.0",
+    "build": 1,
+    "date": 1796615793
+}
